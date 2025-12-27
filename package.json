@@ -1,0 +1,23 @@
+{
+  "name": "qubika-automation-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:chromium:headed": "npx playwright test --headed --project=chromium",
+    "test:firefox:headed": "npx playwright test --headed --project=firefox",
+    "report": "npx playwright show-report",
+    "install:playwright": "npx playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "typescript": "^5.1.0",
+    "ts-node": "^10.9.1",
+    "@types/node": "^18.0.0"
+  },
+  "dependencies": {}
+}
